@@ -1,4 +1,4 @@
-﻿# astra-2cerebro
+# astra-2cerebro
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
@@ -8,7 +8,7 @@
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/astra-2cerebro/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
 Um kit gratuito (MIT) que transforma o **Claude Code** ou o **Codex** em um sistema operacional de IA pessoal: um assistente que conhece vocÃª, seu trabalho, suas prioridades e suas ferramentas, e que responde como um sÃ³cio, nÃ£o como um chatbot genÃ©rico.
 
@@ -21,19 +21,19 @@ Tudo o que o kit cria sÃ£o arquivos Markdown e pastas. Nada fica preso a um fo
 **OpÃ§Ã£o A (mais fÃ¡cil): peÃ§a ao seu assistente.** Abra o Claude Code ou o Codex na pasta onde quer criar o cÃ©rebro e cole:
 
 ```
-Instale o kit https://github.com/inematds/astra-2cerebro nesta pasta seguindo o INSTALAR.md do repositÃ³rio e depois rode /iniciar.
+Instale o kit https://github.com/linnoff88-dev/astra-2cerebro nesta pasta seguindo o INSTALAR.md do repositÃ³rio e depois rode /iniciar.
 ```
 
 **OpÃ§Ã£o B: uma linha no terminal** (Linux, macOS, ou Windows via Git Bash / WSL):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/inematds/astra-2cerebro/main/install.sh | bash -s -- ~/meu-cerebro
+curl -fsSL https://raw.githubusercontent.com/linnoff88-dev/astra-2cerebro/main/install.sh | bash -s -- ~/meu-cerebro
 ```
 
 **OpÃ§Ã£o C: clonar e instalar**
 
 ```bash
-git clone https://github.com/inematds/astra-2cerebro.git
+git clone https://github.com/linnoff88-dev/astra-2cerebro.git
 bash astra-2cerebro/install.sh ~/meu-cerebro
 ```
 
@@ -154,7 +154,7 @@ Use o modelo mais capaz para montar a estrutura e para trabalhos que exigem raci
 
 `/cerebro-3d` pergunta o nome do seu cÃ©rebro e quais categorias mostrar, e gera um app local em `apps/cerebro-3d/`. Precisa de Node.js 22 ou superior (se vocÃª usa Claude Code ou Codex, jÃ¡ tem). Roda com `node serve.mjs`, sem instalar nada, e nunca sai da sua mÃ¡quina.
 
-Busca, leitura da nota, filtros por categoria, sinalizaÃ§Ã£o de pÃ¡ginas velhas ou Ã³rfÃ£s, modo cinema e a animaÃ§Ã£o de crescimento (o cÃ©rebro nascendo de uma ideia atÃ© o globo completo).
+Busca, leitura da nota, filtros por categoria, sinalizaÃ§Ã£o de pÃ¡ginas velhas ou Ã³rfÃ£s, modo cARCKHÉ e a animaÃ§Ã£o de crescimento (o cÃ©rebro nascendo de uma ideia atÃ© o globo completo).
 
 ---
 
@@ -164,9 +164,9 @@ O cÃ©rebro Ã© sÃ³ pastas e Markdown, entÃ£o ele pode ser lido por mais d
 
 | Projeto | O que faz | RepositÃ³rio | Guia |
 |---|---|---|---|
-| **cerebro-mcp** | Servidor MCP que expÃµe o cÃ©rebro como ferramentas (10 de leitura, 3 de escrita opt-in) para Claude Code, Codex, Claude Desktop, n8n e bots. Stdio e HTTP local | [inematds/cerebro-mcp](https://github.com/inematds/cerebro-mcp) | [guia](https://inematds.github.io/cerebro-mcp/guia/) |
-| **cerebro-duplo** | Um cÃ©rebro, dois agentes: `duplo.sh` com verificaÃ§Ã£o de paridade, sync, perfis de modelo e esforÃ§o para Claude Code e Codex, registro de uso, e as skills `qual-agente` e `duplo-verificar` | [inematds/cerebro-duplo](https://github.com/inematds/cerebro-duplo) | [guia](https://inematds.github.io/cerebro-duplo/guia/) |
-| **cerebro-integra** | API HTTP local, bot de Telegram, importadores JSON/CSV/pasta, exportador da wiki, fluxo n8n e ponte de voz. Zero dependÃªncias | [inematds/cerebro-integra](https://github.com/inematds/cerebro-integra) | [guia](https://inematds.github.io/cerebro-integra/guia/) |
+| **cerebro-mcp** | Servidor MCP que expÃµe o cÃ©rebro como ferramentas (10 de leitura, 3 de escrita opt-in) para Claude Code, Codex, Claude Desktop, n8n e bots. Stdio e HTTP local | [linnoff88-dev/cerebro-mcp](https://github.com/linnoff88-dev/cerebro-mcp) | [guia](https://linnoff88-dev.github.io/ |
+| **cerebro-duplo** | Um cÃ©rebro, dois agentes: `duplo.sh` com verificaÃ§Ã£o de paridade, sync, perfis de modelo e esforÃ§o para Claude Code e Codex, registro de uso, e as skills `qual-agente` e `duplo-verificar` | [linnoff88-dev/cerebro-duplo](https://github.com/linnoff88-dev/cerebro-duplo) | [guia](https://linnoff88-dev.github.io/ |
+| **cerebro-integra** | API HTTP local, bot de Telegram, importadores JSON/CSV/pasta, exportador da wiki, fluxo n8n e ponte de voz. Zero dependÃªncias | [linnoff88-dev/cerebro-integra](https://github.com/linnoff88-dev/cerebro-integra) | [guia](https://linnoff88-dev.github.io/ |
 
 Qual usar:
 
@@ -198,4 +198,4 @@ A estrutura deste kit deriva de um kit de cÃ³digo aberto (MIT) para sistemas o
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe
