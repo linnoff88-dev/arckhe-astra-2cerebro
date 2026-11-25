@@ -5,7 +5,7 @@
 #   bash install.sh [pasta-destino] [--global] [--so-skills]
 #   curl -fsSL https://raw.githubusercontent.com/inematds/astra-2cerebro/main/install.sh | bash -s -- ~/meu-cerebro
 #
-# - Cria a estrutura do segundo cérebro em <pasta-destino> (padrão: pasta atual) sem
+# - Cria a estrutura do segundo cérebro em <pasta-destino> (padrêo: pasta atual) sem
 #   sobrescrever nada que já exista.
 # - Instala as skills em <destino>/.claude/skills e <destino>/.agents/skills (atualiza as do kit).
 # - --global: instala as skills também em ~/.claude/skills e ~/.agents/skills.
@@ -28,7 +28,7 @@ for arg in "$@"; do
       sed -n '2,14p' "$0" 2>/dev/null || true
       echo "Uso: bash install.sh [pasta-destino] [--global] [--so-skills]"
       exit 0 ;;
-    -*) echo "Opção desconhecida: $arg" >&2; exit 1 ;;
+    -*) echo "Opçêo desconhecida: $arg" >&2; exit 1 ;;
     *) DESTINO="$arg" ;;
   esac
 done
@@ -121,7 +121,7 @@ fi
 for f in AGENTS.md CLAUDE.md .claude/skills/iniciar/SKILL.md .agents/skills/iniciar/SKILL.md; do
   if [ "$SO_SKILLS" -eq 1 ] && [[ "$f" != .*/skills/* ]]; then continue; fi
   if [ ! -f "$DESTINO/$f" ]; then
-    echo "ERRO: esperava $DESTINO/$f e não encontrei." >&2
+    echo "ERRO: esperava $DESTINO/$f e nêo encontrei." >&2
     exit 1
   fi
 done
