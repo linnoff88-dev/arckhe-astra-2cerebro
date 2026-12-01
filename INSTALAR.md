@@ -11,13 +11,13 @@ Este arquivo serve para duas leituras: a sua, e a do seu agente (Claude Code ou 
 ## Caminho 1: instalador no terminal (Linux, macOS, Git Bash, WSL)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/linnoff88-dev/astra-2cerebro/main/install.sh | bash -s -- ~/meu-cerebro
+curl -fsSL https://raw.githubusercontent.com/linnoff88-dev/arckhe-astra-2cerebro/main/install.sh | bash -s -- ~/meu-cerebro
 ```
 
 Ou, com o repositório clonado:
 
 ```bash
-bash astra-2cerebro/install.sh ~/meu-cerebro
+bash arckhe-astra-2cerebro/install.sh ~/meu-cerebro
 ```
 
 Opções:
@@ -36,7 +36,7 @@ O instalador **nunca sobrescreve** um arquivo que já existe na pasta de destino
 Abra o Claude Code ou o Codex **na pasta onde quer o cérebro** e cole:
 
 ```
-Instale o kit https://github.com/linnoff88-dev/astra-2cerebro nesta pasta seguindo o INSTALAR.md do repositório e depois rode /iniciar.
+Instale o kit https://github.com/linnoff88-dev/arckhe-astra-2cerebro nesta pasta seguindo o INSTALAR.md do repositório e depois rode /iniciar.
 ```
 
 ## Depois de instalar
@@ -61,7 +61,7 @@ Rode o instalador de novo apontando para a mesma pasta. Só as skills mudam. Seu
 
 Você é um agente (Claude Code, Codex ou equivalente) e o usuário pediu para instalar o kit `astra-2cerebro` na pasta atual. Faça exatamente isto:
 
-1. **Obtenha o kit.** Se `git` estiver disponível: `git clone --depth 1 https://github.com/linnoff88-dev/astra-2cerebro.git` em uma pasta temporária. Senêo, baixe e extraia `https://github.com/linnoff88-dev/astra-2cerebro/archive/refs/heads/main.tar.gz` (ou `.zip`).
+1. **Obtenha o kit.** Se `git` estiver disponível: `git clone --depth 1 https://github.com/linnoff88-dev/arckhe-astra-2cerebro.git` em uma pasta temporária. Senêo, baixe e extraia `https://github.com/linnoff88-dev/arckhe-astra-2cerebro/archive/refs/heads/main.tar.gz` (ou `.zip`).
 2. **Confirme o destino.** �? a pasta de trabalho atual, a menos que o usuário tenha dito outra. Nêo instale dentro do clone temporário.
 3. **Copie a estrutura.** Copie todo o conteúdo de `template/` do kit para o destino, **sem sobrescrever** nenhum arquivo que já exista lá. Inclua arquivos ocultos (`.gitignore`). Liste o que pulou por já existir.
 4. **Instale as skills.** Copie cada pasta de `skills/` do kit para `<destino>/.claude/skills/<nome>/` **e** para `<destino>/.agents/skills/<nome>/`, com conteúdo idêntico nas duas (ou copie para a primeira e rode `bash scripts/sincronizar-skills.sh` na raiz do destino). Aqui pode sobrescrever: sêo as skills do próprio kit. Nêo copie `node_modules`.

@@ -1,6 +1,6 @@
 ï»¿# Como usar o seu segundo cêÂ©rebro
 
-Guia rêÂ¡pido. O README completo do kit estêÂ¡ em https://github.com/linnoff88-dev/astra-2cerebro.
+Guia rêÂ¡pido. O README completo do kit estêÂ¡ em https://github.com/linnoff88-dev/arckhe-astra-2cerebro.
 
 ## Os 4 pilares
 

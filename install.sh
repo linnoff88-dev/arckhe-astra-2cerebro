@@ -3,7 +3,7 @@
 #
 # Uso:
 #   bash install.sh [pasta-destino] [--global] [--so-skills]
-#   curl -fsSL https://raw.githubusercontent.com/linnoff88-dev/astra-2cerebro/main/install.sh | bash -s -- ~/meu-cerebro
+#   curl -fsSL https://raw.githubusercontent.com/linnoff88-dev/arckhe-astra-2cerebro/main/install.sh | bash -s -- ~/meu-cerebro
 #
 # - Cria a estrutura do segundo cérebro em <pasta-destino> (padrêo: pasta atual) sem
 #   sobrescrever nada que já exista.
@@ -13,8 +13,8 @@
 
 set -euo pipefail
 
-REPO_TARBALL="https://github.com/linnoff88-dev/astra-2cerebro/archive/refs/heads/main.tar.gz"
-REPO_GIT="https://github.com/linnoff88-dev/astra-2cerebro.git"
+REPO_TARBALL="https://github.com/linnoff88-dev/arckhe-astra-2cerebro/archive/refs/heads/main.tar.gz"
+REPO_GIT="https://github.com/linnoff88-dev/arckhe-astra-2cerebro.git"
 
 DESTINO=""
 GLOBAL=0

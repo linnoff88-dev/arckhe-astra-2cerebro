@@ -8,7 +8,7 @@
 
 ## ðŸ“– User guide
 
-Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-astra-2cerebro/
 
 A free (MIT) kit that turns **Claude Code** or **Codex** into a personal AI operating system: an assistant that knows you, your work, your priorities, and your tools, and responds like a partner, not a generic chatbot.
 
@@ -21,20 +21,20 @@ Everything the kit creates is Markdown files and folders. Nothing is locked to a
 **Option A (easiest): ask your assistant.** Open Claude Code or Codex in the folder where you want to create the brain and paste:
 
 ```
-Install the kit https://github.com/linnoff88-dev/astra-2cerebro in this folder, following the repository's INSTALAR.md, and then run /iniciar.
+Install the kit https://github.com/linnoff88-dev/arckhe-astra-2cerebro in this folder, following the repository's INSTALAR.md, and then run /iniciar.
 ```
 
 **Option B: one line in the terminal** (Linux, macOS, or Windows via Git Bash / WSL):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/linnoff88-dev/astra-2cerebro/main/install.sh | bash -s -- ~/meu-cerebro
+curl -fsSL https://raw.githubusercontent.com/linnoff88-dev/arckhe-astra-2cerebro/main/install.sh | bash -s -- ~/meu-cerebro
 ```
 
 **Option C: clone and install**
 
 ```bash
-git clone https://github.com/linnoff88-dev/astra-2cerebro.git
-bash astra-2cerebro/install.sh ~/meu-cerebro
+git clone https://github.com/linnoff88-dev/arckhe-astra-2cerebro.git
+bash arckhe-astra-2cerebro/install.sh ~/meu-cerebro
 ```
 
 Then open the `~/meu-cerebro` folder in Claude Code or Codex and run `/iniciar`. Details and variations in [INSTALAR.md](INSTALAR.md).
@@ -164,9 +164,9 @@ The brain is just folders and Markdown, so it can be read by more than one agent
 
 | Project | What it does | Repository | Guide |
 |---|---|---|---|
-| **cerebro-mcp** | MCP server that exposes the brain as tools (10 read-only, 3 opt-in write tools) for Claude Code, Codex, Claude Desktop, n8n, and bots. Stdio and local HTTP | [linnoff88-dev/cerebro-mcp](https://github.com/linnoff88-dev/cerebro-mcp) | [guia](https://linnoff88-dev.github.io/ |
-| **cerebro-duplo** | One brain, two agents: `duplo.sh` with parity checking, sync, model and effort profiles for Claude Code and Codex, usage logging, and the `qual-agente` and `duplo-verificar` skills | [linnoff88-dev/cerebro-duplo](https://github.com/linnoff88-dev/cerebro-duplo) | [guia](https://linnoff88-dev.github.io/ |
-| **cerebro-integra** | Local HTTP API, Telegram bot, JSON/CSV/folder importers, wiki exporter, n8n workflow, and voice bridge. Zero dependencies | [linnoff88-dev/cerebro-integra](https://github.com/linnoff88-dev/cerebro-integra) | [guia](https://linnoff88-dev.github.io/ |
+| **cerebro-mcp** | MCP server that exposes the brain as tools (10 read-only, 3 opt-in write tools) for Claude Code, Codex, Claude Desktop, n8n, and bots. Stdio and local HTTP | [linnoff88-dev/cerebro-mcp](https://github.com/linnoff88-dev/cerebro-mcp) | [guia](https://linnoff88-dev.github.io/arckhe-astra-2cerebro/ |
+| **cerebro-duplo** | One brain, two agents: `duplo.sh` with parity checking, sync, model and effort profiles for Claude Code and Codex, usage logging, and the `qual-agente` and `duplo-verificar` skills | [linnoff88-dev/cerebro-duplo](https://github.com/linnoff88-dev/cerebro-duplo) | [guia](https://linnoff88-dev.github.io/arckhe-astra-2cerebro/ |
+| **cerebro-integra** | Local HTTP API, Telegram bot, JSON/CSV/folder importers, wiki exporter, n8n workflow, and voice bridge. Zero dependencies | [linnoff88-dev/cerebro-integra](https://github.com/linnoff88-dev/cerebro-integra) | [guia](https://linnoff88-dev.github.io/arckhe-astra-2cerebro/ |
 
 Which one to use:
 
