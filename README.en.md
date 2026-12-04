@@ -164,7 +164,7 @@ The brain is just folders and Markdown, so it can be read by more than one agent
 
 | Project | What it does | Repository | Guide |
 |---|---|---|---|
-| **cerebro-mcp** | MCP server that exposes the brain as tools (10 read-only, 3 opt-in write tools) for Claude Code, Codex, Claude Desktop, n8n, and bots. Stdio and local HTTP | [linnoff88-dev/cerebro-mcp](https://github.com/linnoff88-dev/cerebro-mcp) | [guia](https://linnoff88-dev.github.io/arckhe-astra-2cerebro/ |
+| **cerebro-mcp** | MCP server that exposes the brain as tools (10 read-only, 3 opt-in write tools) for Claude Code, Codex, Claude Desktop, n8n, and bots. Stdio and local HTTP | [linnoff88-dev/cerebro-mcp](https://github.com/linnoff88-dev/arckhe-cerebro-mcp) | [guia](https://linnoff88-dev.github.io/arckhe-astra-2cerebro/ |
 | **cerebro-duplo** | One brain, two agents: `duplo.sh` with parity checking, sync, model and effort profiles for Claude Code and Codex, usage logging, and the `qual-agente` and `duplo-verificar` skills | [linnoff88-dev/cerebro-duplo](https://github.com/linnoff88-dev/cerebro-duplo) | [guia](https://linnoff88-dev.github.io/arckhe-astra-2cerebro/ |
 | **cerebro-integra** | Local HTTP API, Telegram bot, JSON/CSV/folder importers, wiki exporter, n8n workflow, and voice bridge. Zero dependencies | [linnoff88-dev/cerebro-integra](https://github.com/linnoff88-dev/cerebro-integra) | [guia](https://linnoff88-dev.github.io/arckhe-astra-2cerebro/ |
 

@@ -166,9 +166,9 @@ O cérebro é só pastas e Markdown, então ele pode ser lido por mais de um age
 
 | Projeto | O que faz | Repositório | Guia |
 |---|---|---|---|
-| **cerebro-mcp** | Servidor MCP que expõe o cérebro como ferramentas (10 de leitura, 3 de escrita opt-in) para Claude Code, Codex, Claude Desktop, n8n e bots. Stdio e HTTP local | [linnoff88-dev/cerebro-mcp](https://github.com/linnoff88-dev/cerebro-mcp) | [guia](https://linnoff88-dev.github.io/arckhe-astra-2cerebro/guia/index.html) |
-| **cerebro-duplo** | Um cérebro, dois agentes: `duplo.sh` com verificação de paridade, sync, perfis de modelo e esforço para Claude Code e Codex, registro de uso, e as skills `qual-agente` e `duplo-verificar` | [linnoff88-dev/cerebro-duplo](https://github.com/linnoff88-dev/cerebro-duplo) | [guia](https://linnoff88-dev.github.io/arckhe-astra-2cerebro/guia/index.html) |
-| **cerebro-integra** | API HTTP local, bot de Telegram, importadores JSON/CSV/pasta, exportador da wiki, fluxo n8n e ponte de voz. Zero dependências | [linnoff88-dev/cerebro-integra](https://github.com/linnoff88-dev/cerebro-integra) | [guia](https://linnoff88-dev.github.io/arckhe-astra-2cerebro/guia/index.html) |
+| **cerebro-mcp** | Servidor MCP que expõe o cérebro como ferramentas (10 de leitura, 3 de escrita opt-in) para Claude Code, Codex, Claude Desktop, n8n e bots. Stdio e HTTP local | [linnoff88-dev/cerebro-mcp](https://github.com/linnoff88-dev/arckhe-cerebro-mcp) | [guia](https://linnoff88-dev.github.io/arckhe-astra-2cerebro/guia/index.html) |
+| **cerebro-duplo** | Um cérebro, dois agentes: `duplo.sh` com verificação de paridade, sync, perfis de modelo e esforço para Claude Code e Codex, registro de uso, e as skills `qual-agente` e `duplo-verificar` | [linnoff88-dev/cerebro-duplo](https://github.com/linnoff88-dev/arckhe-cerebro-duplo) | [guia](https://linnoff88-dev.github.io/arckhe-astra-2cerebro/guia/index.html) |
+| **cerebro-integra** | API HTTP local, bot de Telegram, importadores JSON/CSV/pasta, exportador da wiki, fluxo n8n e ponte de voz. Zero dependências | [linnoff88-dev/cerebro-integra](https://github.com/linnoff88-dev/arckhe-cerebro-integra) | [guia](https://linnoff88-dev.github.io/arckhe-astra-2cerebro/guia/index.html) |
 
 Qual usar:
 

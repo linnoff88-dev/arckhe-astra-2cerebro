@@ -2,23 +2,22 @@
 
 <html lang="es">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>astra-2cerebro ê¢â¬â Tu segundo cerebro con IA</title>
-<meta content="Kit gratuito que transforma Claude Code o Codex en un segundo cerebro con IA: contexto, conexiones, skills y ritmo, todo en archivos y carpetas que têÂº controlas." name="description"/>
+<title>astra-2cerebro — Tu segundo cerebro con IA</title>
+<meta content="Kit gratuito que transforma Claude Code o Codex en un segundo cerebro con IA: contexto, conexiones, skills y ritmo, todo en archivos y carpetas que tú controlas." name="description"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
-    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -38,8 +37,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .ARCKHÉ:hover{filter:brightness(1.15)}
+  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .inema:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -47,7 +46,7 @@
   nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
@@ -76,7 +75,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:26px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -92,77 +91,76 @@
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
 </style>
-<link href="https://linnoff88-dev.github.io/arckhe-astra-2cerebro/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-astra-2cerebro/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-astra-2cerebro/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="../en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
+<link href="https://inematds.github.io/astra-2cerebro/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/astra-2cerebro/guia/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/astra-2cerebro/guia/es/" hreflang="es" rel="alternate"/></head>
+<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <nav><div class="wrap">
-<a class="brand" href="#top"><span class="emoji">ê°Å¸Â§Â </span> astra-2cerebro</a>
+<a class="brand" href="#top"><span class="emoji">🧠</span> astra-2cerebro</a>
 <span class="sep">|</span>
 <span class="clubpro">
-<a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">ARCKHÉ AI</a>
+<a class="inema" href="https://linnoff88-dev.github.io/arckhe-astra-2cerebro" rel="noopener" target="_blank">ARCKHÉ AI.CLUB</a>
 <span class="sep">-</span>
-<a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">PRO</a>
+<a class="pro" href="https://linnoff88-dev.github.io/arckhe-astra-2cerebro" rel="noopener" target="_blank">PRO</a>
 </span>
 <div class="links">
-<a class="sec" href="#oque">QuêÂ© es</a>
-<a class="sec" href="#fluxo">CêÂ³mo funciona</a>
-<a class="sec" href="#guia">GuêÂ­a de uso</a>
+<a class="sec" href="#oque">Qué es</a>
+<a class="sec" href="#fluxo">Cómo funciona</a>
+<a class="sec" href="#guia">Guía de uso</a>
 <a class="sec" href="#comandos">Comandos</a>
 <a class="sec" href="#roadmap">Hoja de ruta</a>
-<button aria-label="Cambiar tema" class="tgl" id="themeToggle" title="Cambiar tema">ê°Å¸Åâ¢</button>
-<a class="btn" href="https://github.com/linnoff88-dev/arckhe-astra-2cerebro" rel="noopener" target="_blank">GitHub</a>
+<button aria-label="Cambiar tema" class="tgl" id="themeToggle" title="Cambiar tema">🌙</button>
+<a class="btn" href="https://github.com/inematds/astra-2cerebro" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
 <div class="glow"></div>
 <div class="wrap">
 <div>
-<span class="chip">Kit gratuito êÂ· Claude Code y Codex</span>
-<h1>Tu segundo cerebro con <span class="amb">IA</span>, en archivos que têÂº controlas</h1>
-<p class="lead">Un asistente que te conoce, conoce tu trabajo, tus prioridades y tus herramientas. Responde como un socio, no como un chatbot genêÂ©rico. Todo en Markdown, sin atarte a ningêÂºn proveedor.</p>
+<span class="chip">Kit gratuito · Claude Code y Codex</span>
+<h1>Tu segundo cerebro con <span class="amb">IA</span>, en archivos que tú controlas</h1>
+<p class="lead">Un asistente que te conoce, conoce tu trabajo, tus prioridades y tus herramientas. Responde como un socio, no como un chatbot genérico. Todo en Markdown, sin atarte a ningún proveedor.</p>
 <div class="cta">
-<a class="btn" href="#guia">Empezar la guêÂ­a</a>
-<a class="btn ghost" href="#video">ê¢âÂ¶ Ver el video</a>
-<a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-astra-2cerebro" rel="noopener" target="_blank">Ver en GitHub</a>
+<a class="btn" href="#guia">Empezar la guía</a>
+<a class="btn ghost" href="#video">▶ Ver el video</a>
+<a class="btn ghost" href="https://github.com/inematds/astra-2cerebro" rel="noopener" target="_blank">Ver en GitHub</a>
 </div>
 </div>
-<figure><img alt="El segundo cerebro con IA: contexto, conexiones, skills y automatizaciêÂ³n" src="../assets/hero.jpg"/></figure>
+<figure><img alt="El segundo cerebro con IA: contexto, conexiones, skills y automatización" src="../assets/hero.jpg"/></figure>
 </div>
 </header>
 <section id="video"><div class="wrap">
 <span class="chip">Ver el video</span>
-<h2>Los 5 niveles del segundo cerebro: êÂ¿cuêÂ¡l es el tuyo? (2 min 50, en portuguêÂ©s)</h2>
-<p class="sub">De la carpeta con CLAUDE.md al cerebro siempre encendido: quêÂ© resuelve cada nivel, la memoria de Claude y Codex, y la pregunta que muestra dêÂ³nde parar.</p>
+<h2>Los 5 niveles del segundo cerebro: ¿cuál es el tuyo? (2 min 50, en portugués)</h2>
+<p class="sub">De la carpeta con CLAUDE.md al cerebro siempre encendido: qué resuelve cada nivel, la memoria de Claude y Codex, y la pregunta que muestra dónde parar.</p>
 <div style="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;border:1px solid var(--line)"><iframe src="https://www.youtube-nocookie.com/embed/7JYFj-j1TMQ" title="Video: los 5 niveles del segundo cerebro" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
-<p style="margin-top:14px"><a class="btn ghost" href="https://www.youtube.com/watch?v=7JYFj-j1TMQ" target="_blank" rel="noopener">YouTube</a> <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-astra-2cerebro/releases/download/video-v1.0.0/cerebro-niveis-16x9.mp4">Descargar el MP4</a></p>
+<p style="margin-top:14px"><a class="btn ghost" href="https://www.youtube.com/watch?v=7JYFj-j1TMQ" target="_blank" rel="noopener">YouTube</a> <a class="btn ghost" href="https://github.com/inematds/astra-2cerebro/releases/download/video-v1.0.0/cerebro-niveis-16x9.mp4">Descargar el MP4</a></p>
 </div></section>
 <section id="oque"><div class="wrap">
-<span class="chip">QuêÂ© es</span>
+<span class="chip">Qué es</span>
 <h2>Un sistema operativo de IA personal, hecho de carpetas</h2>
-<p class="sub">El kit instala una estructura de archivos y ocho skills en tu Claude Code o Codex. El agente lee el manual antes de cada mensaje, sabe dêÂ³nde estêÂ¡ cada cosa y la busca en vez de adivinar.</p>
+<p class="sub">El kit instala una estructura de archivos y ocho skills en tu Claude Code o Codex. El agente lee el manual antes de cada mensaje, sabe dónde está cada cosa y la busca en vez de adivinar.</p>
 <div class="grid g3">
-<div class="card"><h3>ê°Å¸Â§Â  Te conoce de verdad</h3><p>Una entrevista de 7 preguntas crea el contexto inicial: quiêÂ©n eres, quêÂ© haces, para quiêÂ©n, quêÂ© importa este trimestre y cêÂ³mo escribes.</p></div>
-<div class="card"><h3>ê°Å¸ââ Relaciona, no acumula</h3><p>Las transcripciones, los documentos y las notas se convierten en pêÂ¡ginas de wiki interconectadas. Las personas, los proyectos, las reuniones y las decisiones aparecen conectados, y el cerebro 3D lo muestra.</p></div>
-<div class="card"><h3>ê°Å¸âË Mejora en ciclos</h3><p>AuditorêÂ­a con una puntuaciêÂ³n de 0 a 100 basada en evidencias; despuêÂ©s, una mejora a la vez. El historial muestra la evoluciêÂ³n mes a mes.</p></div>
+<div class="card"><h3>🧠 Te conoce de verdad</h3><p>Una entrevista de 7 preguntas crea el contexto inicial: quién eres, qué haces, para quién, qué importa este trimestre y cómo escribes.</p></div>
+<div class="card"><h3>🔗 Relaciona, no acumula</h3><p>Las transcripciones, los documentos y las notas se convierten en páginas de wiki interconectadas. Las personas, los proyectos, las reuniones y las decisiones aparecen conectados, y el cerebro 3D lo muestra.</p></div>
+<div class="card"><h3>📈 Mejora en ciclos</h3><p>Auditoría con una puntuación de 0 a 100 basada en evidencias; después, una mejora a la vez. El historial muestra la evolución mes a mes.</p></div>
 </div>
 </div></section>
 <section id="fluxo"><div class="wrap">
-<span class="chip">CêÂ³mo funciona</span>
+<span class="chip">Cómo funciona</span>
 <h2>Cuatro pilares, un ciclo</h2>
-<p class="sub">Contexto y Conexiones forman el segundo cerebro. Capacidades y Cadencia forman el sistema operativo. El orden importa: sin los dos primeros, las skills y automatizaciones quedan genêÂ©ricas.</p>
+<p class="sub">Contexto y Conexiones forman el segundo cerebro. Capacidades y Cadencia forman el sistema operativo. El orden importa: sin los dos primeros, las skills y automatizaciones quedan genéricas.</p>
 <div class="flow">
-<span>/iniciar</span><span class="arr">ê¢â â</span>
-<span>usar una semana</span><span class="arr">ê¢â â</span>
-<span>/auditar</span><span class="arr">ê¢â â</span>
-<span>/evoluir</span><span class="arr">ê¢â â</span>
-<span>construir</span><span class="arr">ê¢â â</span>
+<span>/iniciar</span><span class="arr">→</span>
+<span>usar una semana</span><span class="arr">→</span>
+<span>/auditar</span><span class="arr">→</span>
+<span>/evoluir</span><span class="arr">→</span>
+<span>construir</span><span class="arr">→</span>
 <span>/auditar</span>
 </div>
 <div class="grid g4" style="margin-top:28px">
-<div class="card"><span class="num">1</span><h3>Contexto</h3><p>Lo que cambia poco: quiêÂ©n eres, tu trabajo, tus metas y tu pêÂºblico. EstêÂ¡ en <code>contexto/</code>, <code>referencias/</code> e <code>wiki/</code>.</p></div>
-<div class="card"><span class="num">2</span><h3>Conexiones</h3><p>Las herramientas del dêÂ­a a dêÂ­a, donde los datos cambian constantemente: correo, agenda, tareas, finanzas. Registradas en <code>conexoes.md</code>.</p></div>
+<div class="card"><span class="num">1</span><h3>Contexto</h3><p>Lo que cambia poco: quién eres, tu trabajo, tus metas y tu público. Está en <code>contexto/</code>, <code>referencias/</code> e <code>wiki/</code>.</p></div>
+<div class="card"><span class="num">2</span><h3>Conexiones</h3><p>Las herramientas del día a día, donde los datos cambian constantemente: correo, agenda, tareas, finanzas. Registradas en <code>conexoes.md</code>.</p></div>
 <div class="card"><span class="num">3</span><h3>Capacidades</h3><p>Una frase corta activa un flujo de varios pasos que entrega algo utilizable. Son las skills en <code>.claude/skills/</code> e <code>.agents/skills/</code>.</p></div>
-<div class="card"><span class="num">4</span><h3>Cadencia</h3><p>Cosas êÂºtiles que suceden sin que las pidas, con registro de ejecuciêÂ³n en <code>rotinas/</code>. Solo despuêÂ©s de que funcionen manualmente.</p></div>
+<div class="card"><span class="num">4</span><h3>Cadencia</h3><p>Cosas útiles que suceden sin que las pidas, con registro de ejecución en <code>rotinas/</code>. Solo después de que funcionen manualmente.</p></div>
 </div>
 </div></section>
 <section id="pre"><div class="wrap">
@@ -170,25 +168,25 @@
 <h2>Casi nada, aparte del agente que ya usas</h2>
 <p class="sub">No necesitas saber programar. Conversas con el agente y las skills hacen el resto.</p>
 <div class="grid g3">
-<div class="card"><h3>Claude Code o Codex</h3><p>Uno de los dos, instalado y con una suscripciêÂ³n activa. Las skills funcionan igual en ambos.</p><pre><span class="c"># revisa</span>
+<div class="card"><h3>Claude Code o Codex</h3><p>Uno de los dos, instalado y con una suscripción activa. Las skills funcionan igual en ambos.</p><pre><span class="c"># revisa</span>
 <span class="k">claude</span> --version
 <span class="k">codex</span> --version</pre></div>
-<div class="card"><h3>Terminal con bash (opcional)</h3><p>Solo para el instalador de una lêÂ­nea. En Windows, Git Bash o WSL. Sin bash, el propio agente lo instala.</p><pre><span class="c"># Linux, macOS, Git Bash, WSL</span>
+<div class="card"><h3>Terminal con bash (opcional)</h3><p>Solo para el instalador de una línea. En Windows, Git Bash o WSL. Sin bash, el propio agente lo instala.</p><pre><span class="c"># Linux, macOS, Git Bash, WSL</span>
 <span class="k">bash</span> --version</pre></div>
 <div class="card"><h3>Node.js 22+ (solo para el cerebro 3D)</h3><p>Quienes usan Claude Code o Codex ya lo tienen. La app 3D funciona sin instalar dependencias.</p><pre><span class="c"># debe ser 22 o superior</span>
 <span class="k">node</span> --version</pre></div>
 </div>
 </div></section>
 <section id="guia"><div class="wrap">
-<span class="chip">GuêÂ­a de uso êÂ· paso a paso</span>
-<h2>De cero a un cerebro auditado en 14 dêÂ­as</h2>
+<span class="chip">Guía de uso · paso a paso</span>
+<h2>De cero a un cerebro auditado en 14 días</h2>
 <p class="sub">Los comandos de abajo funcionan en Claude Code con <code>/</code> y en Codex con <code>$</code>.</p>
 <div class="step"><div class="b">1</div><div>
 <h3>Instala el kit</h3>
-<p>Una lêÂ­nea en el terminal crea la estructura en una carpeta e instala las ocho skills. Volver a ejecutarla es seguro: no sobrescribe nada tuyo.</p>
-<pre><span class="k">curl</span> -fsSL <span class="s">https://raw.githubusercontent.com/linnoff88-dev/arckhe-astra-2cerebro/main/install.sh</span> | <span class="k">bash</span> -s -- ~/meu-cerebro</pre>
-<p>êÂ¿Sin terminal? Abre el agente en la carpeta que quieras y pega:</p>
-<pre><span class="s">Instale o kit https://github.com/linnoff88-dev/arckhe-astra-2cerebro nesta pasta seguindo o INSTALAR.md do repositêÂ³rio e depois rode /iniciar.</span></pre>
+<p>Una línea en el terminal crea la estructura en una carpeta e instala las ocho skills. Volver a ejecutarla es seguro: no sobrescribe nada tuyo.</p>
+<pre><span class="k">curl</span> -fsSL <span class="s">https://raw.githubusercontent.com/inematds/astra-2cerebro/main/install.sh</span> | <span class="k">bash</span> -s -- ~/meu-cerebro</pre>
+<p>¿Sin terminal? Abre el agente en la carpeta que quieras y pega:</p>
+<pre><span class="s">Instale o kit https://github.com/inematds/astra-2cerebro nesta pasta seguindo o INSTALAR.md do repositório e depois rode /iniciar.</span></pre>
 </div></div>
 <div class="step"><div class="b">2</div><div>
 <h3>Haz la entrevista inicial</h3>
@@ -198,14 +196,14 @@
 <span class="k">/iniciar</span>        <span class="c"># en Codex: $iniciar</span></pre>
 </div></div>
 <div class="step"><div class="b">3</div><div>
-<h3>Haz la prueba del êÂ«guauêÂ»</h3>
-<p>Abre una conversaciêÂ³n nueva y pregunta. Si la respuesta menciona tus prioridades y tu problema real, funcionêÂ³.</p>
+<h3>Haz la prueba del «guau»</h3>
+<p>Abre una conversación nueva y pregunta. Si la respuesta menciona tus prioridades y tu problema real, funcionó.</p>
 <pre><span class="s">Quem sou eu e no que devo focar esta semana?</span></pre>
 </div></div>
 <div class="step"><div class="b">4</div><div>
 <h3>Conecta una herramienta a la vez</h3>
-<p>Piensa en siete êÂ¡reas: ingresos, clientes, agenda, comunicaciêÂ³n, tareas, reuniones y conocimiento. PêÂ­dele al agente la mejor opciêÂ³n para cada una.</p>
-<pre><span class="s">Quero conectar o Google Calendar. Qual êÂ© o melhor caminho: MCP, API com script, ou exportaêÂ§êÂ£o?</span>
+<p>Piensa en siete áreas: ingresos, clientes, agenda, comunicación, tareas, reuniones y conocimiento. Pídele al agente la mejor opción para cada una.</p>
+<pre><span class="s">Quero conectar o Google Calendar. Qual é o melhor caminho: MCP, API com script, ou exportação?</span>
 <span class="c"># lo configura y registra en conexiones.md y referencias/&lt;ferramenta&gt;-api.md</span></pre>
 </div></div>
 <div class="step"><div class="b">5</div><div>
@@ -218,26 +216,26 @@
 </div></div>
 <div class="step"><div class="b">6</div><div>
 <h3>Audita</h3>
-<p>El dêÂ­a 7, la auditorêÂ­a califica los cuatro pilares con evidencias, prueba las rutas del manual y guarda un informe fechado. Una instalaciêÂ³n nueva queda en êÂ«No comprobadoêÂ». Es lo esperado.</p>
+<p>El día 7, la auditoría califica los cuatro pilares con evidencias, prueba las rutas del manual y guarda un informe fechado. Una instalación nueva queda en «No comprobado». Es lo esperado.</p>
 <pre><span class="k">/auditar</span>
-<span class="c"># informe en auditorias/AAAA-MM-DD-HHMM.md êÂ· notas en auditorias/historico.md</span></pre>
+<span class="c"># informe en auditorias/AAAA-MM-DD-HHMM.md · notas en auditorias/historico.md</span></pre>
 </div></div>
 <div class="step"><div class="b">7</div><div>
 <h3>Cierra una brecha a la vez</h3>
-<p>Lee la êÂºltima auditorêÂ­a, elige una brecha, delimita el alcance (eliminar, automatizar o delegar; la menor autonomêÂ­a que resuelva; una mêÂ©trica) y entrega un artefacto.</p>
+<p>Lee la última auditoría, elige una brecha, delimita el alcance (eliminar, automatizar o delegar; la menor autonomía que resuelva; una métrica) y entrega un artefacto.</p>
 <pre><span class="k">/evoluir</span>
-<span class="c"># entrega: prompt guardado, script, skill, rutina o reparaciêÂ³n verificada</span></pre>
+<span class="c"># entrega: prompt guardado, script, skill, rutina o reparación verificada</span></pre>
 </div></div>
 <div class="step"><div class="b">8</div><div>
 <h3>Crea rutinas con registro</h3>
-<p>Cuando algo debe ocurrir sin que têÂº lo pidas. La primera versiêÂ³n siempre es manual; solo se programa despuêÂ©s de dos ejecuciones exitosas.</p>
-<pre><span class="k">/rotina</span> toda segunda êÂ s 8h, resumo das reuniêÂµes da semana passada em projetos/</pre>
+<p>Cuando algo debe ocurrir sin que tú lo pidas. La primera versión siempre es manual; solo se programa después de dos ejecuciones exitosas.</p>
+<pre><span class="k">/rotina</span> toda segunda às 8h, resumo das reuniões da semana passada em projetos/</pre>
 </div></div>
 <div class="step"><div class="b">9</div><div>
 <h3>Mira el cerebro en 3D</h3>
-<p>Un globo interactivo y local con bêÂºsqueda, lectura de notas, pêÂ¡ginas antiguas u huêÂ©rfanas seêÂ±aladas, modo cine y la animaciêÂ³n de crecimiento.</p>
+<p>Un globo interactivo y local con búsqueda, lectura de notas, páginas antiguas u huérfanas señaladas, modo cine y la animación de crecimiento.</p>
 <pre><span class="k">/cerebro-3d</span>
-<span class="c"># genera apps/cerebro-3d/ êÂ· despuêÂ©s: node build.mjs &amp;&amp; node serve.mjs</span></pre>
+<span class="c"># genera apps/cerebro-3d/ · después: node build.mjs &amp;&amp; node serve.mjs</span></pre>
 </div></div>
 </div></section>
 <section id="comandos"><div class="wrap">
@@ -247,39 +245,39 @@
 <div class="grid g4">
 <div class="card"><h3>/iniciar</h3><p>Entrevista de 7 preguntas. Crea contexto, voz, conexiones y el manual. Vuelve a ejecutarla cuando quieras.</p></div>
 <div class="card"><h3>/entrevista</h3><p>Entrevista profunda sobre un tema, guardando cada respuesta en un archivo.</p></div>
-<div class="card"><h3>/wiki</h3><p>Las fuentes en bruto se convierten en pêÂ¡ginas interconectadas con êÂ­ndice y registro. Ingiere, consulta, revisa.</p></div>
+<div class="card"><h3>/wiki</h3><p>Las fuentes en bruto se convierten en páginas interconectadas con índice y registro. Ingiere, consulta, revisa.</p></div>
 <div class="card"><h3>/vincular</h3><p>Agrega una ruta al manual para un proyecto, carpeta o fuente.</p></div>
-<div class="card"><h3>/auditar</h3><p>CalificaciêÂ³n de 0 a 100 de los cuatro pilares, con evidencias e informe fechado.</p></div>
-<div class="card"><h3>/evoluir</h3><p>Cierra una brecha de la auditorêÂ­a con un artefacto entregado.</p></div>
+<div class="card"><h3>/auditar</h3><p>Calificación de 0 a 100 de los cuatro pilares, con evidencias e informe fechado.</p></div>
+<div class="card"><h3>/evoluir</h3><p>Cierra una brecha de la auditoría con un artefacto entregado.</p></div>
 <div class="card"><h3>/rotina</h3><p>Rutina recurrente con activador, resultado, instrucciones para detenerla y registro de ejecuciones.</p></div>
 <div class="card"><h3>/cerebro-3d</h3><p>Globo 3D local del conocimiento guardado, en PT-BR, sin instalar dependencias.</p></div>
 </div>
 </div></section>
 <section id="roadmap"><div class="wrap">
 <span class="chip">Hoja de ruta</span>
-<h2>QuêÂ© estêÂ¡ listo y quêÂ© viene despuêÂ©s</h2>
-<p class="sub">El kit empieza de forma sencilla a propêÂ³sito. El archivo <code>EXPANSOES.md</code> dentro del cerebro dice quêÂ© agregar a medida que crece y quêÂ© no agregar.</p>
-<div class="phase"><div class="tag">v1.0</div><div class="d"><strong>Kit completo</strong><span>Plantilla del cerebro en PT-BR, ocho skills para Claude Code y Codex, instalador idempotente, auditorêÂ­a con historial, wiki, rutinas y cerebro 3D traducido.</span></div></div>
-<div class="phase"><div class="tag">DespuêÂ©s</div><div class="d"><strong>Panel local</strong><span>Agenda, mensajes y mêÂ©tricas en una sola pantalla, leyendo las mismas conexiones del cerebro. PêÂ­deselo al agente despuêÂ©s de que existan las conexiones.</span></div></div>
-<div class="phase"><div class="tag">DespuêÂ©s</div><div class="d"><strong>Instalador de PowerShell</strong><span>Hoy, en Windows sin Git Bash o WSL, se usa la ruta del agente, que copia los archivos por ti.</span></div></div>
-<div class="phase"><div class="tag">DespuêÂ©s</div><div class="d"><strong>MêÂ¡s adaptadores en 3D</strong><span>Lectura directa de exportaciones de Notion, Drive y transcripciones en JSON, ademêÂ¡s de Markdown y la memoria de los agentes.</span></div></div>
+<h2>Qué está listo y qué viene después</h2>
+<p class="sub">El kit empieza de forma sencilla a propósito. El archivo <code>EXPANSOES.md</code> dentro del cerebro dice qué agregar a medida que crece y qué no agregar.</p>
+<div class="phase"><div class="tag">v1.0</div><div class="d"><strong>Kit completo</strong><span>Plantilla del cerebro en PT-BR, ocho skills para Claude Code y Codex, instalador idempotente, auditoría con historial, wiki, rutinas y cerebro 3D traducido.</span></div></div>
+<div class="phase"><div class="tag">Después</div><div class="d"><strong>Panel local</strong><span>Agenda, mensajes y métricas en una sola pantalla, leyendo las mismas conexiones del cerebro. Pídeselo al agente después de que existan las conexiones.</span></div></div>
+<div class="phase"><div class="tag">Después</div><div class="d"><strong>Instalador de PowerShell</strong><span>Hoy, en Windows sin Git Bash o WSL, se usa la ruta del agente, que copia los archivos por ti.</span></div></div>
+<div class="phase"><div class="tag">Después</div><div class="d"><strong>Más adaptadores en 3D</strong><span>Lectura directa de exportaciones de Notion, Drive y transcripciones en JSON, además de Markdown y la memoria de los agentes.</span></div></div>
 </div></section>
 <footer>
 <div class="wrap">
 <div class="pill">Markdown</div><div class="pill">Claude Code</div><div class="pill">Codex</div><div class="pill">Bash</div><div class="pill">Node.js</div>
-<p style="margin-top:18px">astra-2cerebro êÂ· MIT êÂ·
-      <a href="https://github.com/linnoff88-dev/arckhe-astra-2cerebro">github.com/linnoff88-dev/arckhe-astra-2cerebro</a> êÂ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
+<p style="margin-top:18px">astra-2cerebro · MIT ·
+      <a href="https://github.com/inematds/astra-2cerebro">github.com/linnoff88-dev/astra-2cerebro</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-astra-2cerebro">ARCKHÉ AI.CLUB</a></p>
 </div>
 </footer>
 <script>
   (function(){
     var KEY='astra-2cerebro-theme';
     var b=document.body, t=document.getElementById('themeToggle');
-    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='ê¢Ëâ¬ê¯Â¸Â'; }
+    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; }
     t.addEventListener('click',function(){
       var light=b.classList.toggle('light');
-      t.textContent=light?'ê¢Ëâ¬ê¯Â¸Â':'ê°Å¸Åâ¢';
+      t.textContent=light?'☀️':'🌙';
       localStorage.setItem(KEY, light?'light':'dark');
     });
   })();
