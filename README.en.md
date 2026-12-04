@@ -154,7 +154,7 @@ Use the most capable model to set up the structure and for work that requires he
 
 `/cerebro-3d` asks for your brain's name and which categories to show, then generates a local app in `apps/cerebro-3d/`. It requires Node.js 22 or higher (if you use Claude Code or Codex, you already have it). Run it with `node serve.mjs`, without installing anything, and it never leaves your machine.
 
-Search, note reading, category filters, flags for old or orphaned pages, cARCKHÉ mode, and the growth animation (the brain growing from an idea into a complete globe).
+Search, note reading, category filters, flags for old or orphaned pages, cinema mode, and the growth animation (the brain growing from an idea into a complete globe).
 
 ---
 

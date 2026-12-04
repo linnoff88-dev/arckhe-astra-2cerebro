@@ -156,7 +156,7 @@ Use o modelo mais capaz para montar a estrutura e para trabalhos que exigem raci
 
 `/cerebro-3d` pergunta o nome do seu cérebro e quais categorias mostrar, e gera um app local em `apps/cerebro-3d/`. Precisa de Node.js 22 ou superior (se você usa Claude Code ou Codex, já tem). Roda com `node serve.mjs`, sem instalar nada, e nunca sai da sua máquina.
 
-Busca, leitura da nota, filtros por categoria, sinalização de páginas velhas ou órfãs, modo carckhe e a animação de crescimento (o cérebro nascendo de uma ideia até o globo completo).
+Busca, leitura da nota, filtros por categoria, sinalização de páginas velhas ou órfãs, modo cinema e a animação de crescimento (o cérebro nascendo de uma ideia até o globo completo).
 
 ---
 

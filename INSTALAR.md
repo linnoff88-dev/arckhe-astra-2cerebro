@@ -1,6 +1,6 @@
 ?# Instalar o astra-2cerebro
 
-Este arquivo serve para duas leituras: a sua, e a do seu agente (Claude Code ou Codex). Se você colou a URL do repositório no agente e pediu para instalar, ele deve seguir a seçêo **"Instruções para o agente"** abaixo.
+Este arquivo serve para duas leituras: a sua, e a do seu agente (Claude Code ou Codex). Se você colou a URL do repositório no agente e pediu para instalar, ele deve seguir a seção **"Instruções para o agente"** abaixo.
 
 ## Requisitos
 
@@ -22,7 +22,7 @@ bash arckhe-astra-2cerebro/install.sh ~/meu-cerebro
 
 Opções:
 
-| Opçêo | Efeito |
+| Opção | Efeito |
 |---|---|
 | `install.sh <pasta>` | Cria a estrutura do cérebro na pasta e instala as skills em `<pasta>/.claude/skills` e `<pasta>/.agents/skills` |
 | `install.sh <pasta> --global` | Além do acima, instala as skills em `~/.claude/skills` e `~/.agents/skills`, para valerem em qualquer projeto. Substitui skills globais de mesmo nome (`wiki`, `rotina`, `entrevista`...) se já existirem |
@@ -61,12 +61,12 @@ Rode o instalador de novo apontando para a mesma pasta. Só as skills mudam. Seu
 
 Você é um agente (Claude Code, Codex ou equivalente) e o usuário pediu para instalar o kit `astra-2cerebro` na pasta atual. Faça exatamente isto:
 
-1. **Obtenha o kit.** Se `git` estiver disponível: `git clone --depth 1 https://github.com/linnoff88-dev/arckhe-astra-2cerebro.git` em uma pasta temporária. Senêo, baixe e extraia `https://github.com/linnoff88-dev/arckhe-astra-2cerebro/archive/refs/heads/main.tar.gz` (ou `.zip`).
-2. **Confirme o destino.** �? a pasta de trabalho atual, a menos que o usuário tenha dito outra. Nêo instale dentro do clone temporário.
+1. **Obtenha o kit.** Se `git` estiver disponível: `git clone --depth 1 https://github.com/linnoff88-dev/arckhe-astra-2cerebro.git` em uma pasta temporária. Senão, baixe e extraia `https://github.com/linnoff88-dev/arckhe-astra-2cerebro/archive/refs/heads/main.tar.gz` (ou `.zip`).
+2. **Confirme o destino.** �? a pasta de trabalho atual, a menos que o usuário tenha dito outra. Não instale dentro do clone temporário.
 3. **Copie a estrutura.** Copie todo o conteúdo de `template/` do kit para o destino, **sem sobrescrever** nenhum arquivo que já exista lá. Inclua arquivos ocultos (`.gitignore`). Liste o que pulou por já existir.
-4. **Instale as skills.** Copie cada pasta de `skills/` do kit para `<destino>/.claude/skills/<nome>/` **e** para `<destino>/.agents/skills/<nome>/`, com conteúdo idêntico nas duas (ou copie para a primeira e rode `bash scripts/sincronizar-skills.sh` na raiz do destino). Aqui pode sobrescrever: sêo as skills do próprio kit. Nêo copie `node_modules`.
+4. **Instale as skills.** Copie cada pasta de `skills/` do kit para `<destino>/.claude/skills/<nome>/` **e** para `<destino>/.agents/skills/<nome>/`, com conteúdo idêntico nas duas (ou copie para a primeira e rode `bash scripts/sincronizar-skills.sh` na raiz do destino). Aqui pode sobrescrever: são as skills do próprio kit. Não copie `node_modules`.
 5. **Confira.** Devem existir `<destino>/AGENTS.md`, `<destino>/CLAUDE.md`, `<destino>/.claude/skills/iniciar/SKILL.md` e `<destino>/.agents/skills/iniciar/SKILL.md`.
-6. **Limpe.** Remova o clone temporário. Nêo apague nada do destino.
-7. **Diga ao usuário** que a instalaçêo terminou e que o próximo passo é rodar `/iniciar` (Claude Code) ou `$iniciar` (Codex). Se o usuário já pediu para rodar o `/iniciar`, rode.
+6. **Limpe.** Remova o clone temporário. Não apague nada do destino.
+7. **Diga ao usuário** que a instalação terminou e que o próximo passo é rodar `/iniciar` (Claude Code) ou `$iniciar` (Codex). Se o usuário já pediu para rodar o `/iniciar`, rode.
 
-Nêo peça chaves de API, nêo crie `.env`, nêo inicie repositório git sem o usuário pedir.
+Não peça chaves de API, não crie `.env`, não inicie repositório git sem o usuário pedir.
