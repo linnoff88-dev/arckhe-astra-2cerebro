@@ -8,7 +8,7 @@
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/astra-2cerebro/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-astra-2cerebro/guia/es/**
 
 Un kit gratuito (MIT) que transforma **Claude Code** o **Codex** en un sistema operativo de IA personal: un asistente que te conoce a ti, tu trabajo, tus prioridades y tus herramientas, y que responde como un socio, no como un chatbot genérico.
 
@@ -164,9 +164,9 @@ El cerebro son solo carpetas y Markdown, así que puede ser leído por más de u
 
 | Proyecto | Qué hace | Repositorio | Guía |
 |---|---|---|---|
-| **cerebro-mcp** | Servidor MCP que expone el cerebro como herramientas (10 de lectura, 3 de escritura optativa) para Claude Code, Codex, Claude Desktop, n8n y bots. Stdio y HTTP local | [linnoff88-dev/cerebro-mcp](https://github.com/inematds/cerebro-mcp) | [guia](https://inematds.github.io/cerebro-mcp/guia/) |
-| **cerebro-duplo** | Un cerebro, dos agentes: `duplo.sh` con verificación de paridad, sincronización, perfiles de modelo y esfuerzo para Claude Code y Codex, registro de uso y las skills `qual-agente` y `duplo-verificar` | [linnoff88-dev/cerebro-duplo](https://github.com/inematds/cerebro-duplo) | [guia](https://inematds.github.io/cerebro-duplo/guia/) |
-| **cerebro-integra** | API HTTP local, bot de Telegram, importadores JSON/CSV/carpeta, exportador de la wiki, flujo de n8n y puente de voz. Cero dependencias | [linnoff88-dev/cerebro-integra](https://github.com/inematds/cerebro-integra) | [guia](https://inematds.github.io/cerebro-integra/guia/) |
+| **cerebro-mcp** | Servidor MCP que expone el cerebro como herramientas (10 de lectura, 3 de escritura optativa) para Claude Code, Codex, Claude Desktop, n8n y bots. Stdio y HTTP local | [linnoff88-dev/cerebro-mcp](https://github.com/inematds/cerebro-mcp) | [guia](https://linnoff88-dev.github.io/arckhe-cerebro-mcp/guia/) |
+| **cerebro-duplo** | Un cerebro, dos agentes: `duplo.sh` con verificación de paridad, sincronización, perfiles de modelo y esfuerzo para Claude Code y Codex, registro de uso y las skills `qual-agente` y `duplo-verificar` | [linnoff88-dev/cerebro-duplo](https://github.com/inematds/cerebro-duplo) | [guia](https://linnoff88-dev.github.io/arckhe-cerebro-duplo/guia/) |
+| **cerebro-integra** | API HTTP local, bot de Telegram, importadores JSON/CSV/carpeta, exportador de la wiki, flujo de n8n y puente de voz. Cero dependencias | [linnoff88-dev/cerebro-integra](https://github.com/inematds/cerebro-integra) | [guia](https://linnoff88-dev.github.io/arckhe-cerebro-integra/guia/) |
 
 Cuál usar:
 
